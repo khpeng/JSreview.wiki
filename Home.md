@@ -2,19 +2,19 @@ Welcome to the JS review wiki!
 
 JavaScript is a lightweight, interpreted programming language with object-oriented capabilities that allows you to build interactivity into otherwise static HTML pages.
 
-advantages:
-     Less server interaction, Immediate feedback to the visitors, Increased interactivity, Richer interfaces
+Advantages:
+         Less server interaction, Immediate feedback to the visitors, Increased interactivity, Richer interfaces
 
-disadvantages:
-     can not be used for Networking applications 
-     Client-side JavaScript does not allow the reading or writing of files.
+Disadvantages:
+          can not be used for Networking applications 
+          Client-side JavaScript does not allow the reading or writing of files.
 
 Naming Convention: 
-      should not use reserved.
-      should not start with numeral(0-9)
-      case sensitive 
+            should not use reserved.
+            should not start with numeral(0-9)
+             case sensitive 
 
-Create Object:
+Object:
      var emp = {
        name: "Zara",
       age: 10
@@ -24,8 +24,10 @@ Ex:
     function func(x){
        console.log(typeof x, arguments.length);
     }
-array:
+
+Array:
      pop() end push() end reverse() sort()
+
 **typeOf ** console.log(typeof x, arguments.length); return **null value** as **object**
 
 **concat()** return a new string of two strings.
