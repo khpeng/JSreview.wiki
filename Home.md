@@ -14,6 +14,12 @@ Naming Convention:
             should not start with numeral(0-9)
              case sensitive 
 
+primitive: immutable
+Data Type:
+         null, symbol, string, number, boolean, undefined
+         (non Primitive) object
+
+
 Object:
      var emp = {
        name: "Zara",
